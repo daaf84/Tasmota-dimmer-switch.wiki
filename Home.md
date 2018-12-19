@@ -12,6 +12,9 @@ The inside houses 2 PCB's; a power board and a control board:
 The control board:
 ![control board](https://github.com/daaf84/Tasmota-dimmer-switch/blob/master/IMG_0125.jpg?raw=true)
 
+There are two main chips on board: An ESP8266 and a Nuvoton n76e003at20
+The Nuvoton will do the switch side of it all, the ESP communication.
+
 The mains board:
 ![mains board](https://github.com/daaf84/Tasmota-dimmer-switch/blob/master/IMG_0128.jpg?raw=true)
 
@@ -68,5 +71,4 @@ The module will restart and you are done!
 ![](https://github.com/daaf84/Tasmota-dimmer-switch/blob/master/Schermafbeelding%202018-12-19%20om%2017.48.54.png?raw=true)
 You can now toggle the light and use the slider to dimm the lights from the tasmota webpage.
 Or better, use your favorite domotica software to control it via MQTT.
-
 
